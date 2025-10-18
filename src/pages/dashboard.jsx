@@ -159,15 +159,7 @@ User Input: ${newUserMessage.text}
 
       {/* Main Body */}
       <div className={styles.mainBody}>
-        {/* Sidebar */}
-        <aside className={styles.sidebar}>
-          <h2 className={styles.sidebarHeading}>Navigation</h2>
-          <nav className={styles.navLinks}>
-            <a href="#">🏠 Library</a>
-            <a href="#">📊 New Project</a>
-            <a href="#">⚙️ Settings</a>
-          </nav>
-        </aside>
+     
 
         {/* Chat Content */}
         <main className={`${styles.content} flex flex-col justify-between`}>
